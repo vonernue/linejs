@@ -1,6 +1,6 @@
 {
 	"name": "@evex-dev/linejs",
-	"version": "3.6.5",
+	"version": "3.6.13",
 	"description": "LINE SelfBot library for Node.js",
 	"keywords": [
 		"line",
@@ -68,7 +68,7 @@
 		"typecheck": "tsc --noEmit"
 	},
 	"dependencies": {
-		"@evex-dev/linejs-types": "^3.6.5",
+		"@evex-dev/linejs-types": "^3.6.13",
 		"@noble/ciphers": "^2.2.0",
 		"@types/crypto-js": "^4.2.2",
 		"@types/thrift": "^0.10.17",
@@ -77,16 +77,16 @@
 		"node-bignumber": "^1.2.2",
 		"node-int64": "^0.4.0",
 		"opusscript": "^0.1.1",
-		"thrift": "^0.20.0",
+		"thrift": "^0.25.0",
 		"tweetnacl": "^1.0.3",
-		"undici": "^7.16.0"
+		"undici": "^7.30.2"
 	},
 	"devDependencies": {
 		"typescript": "^5.9.3",
-		"vite-plus": "^1.4.0"
+		"vite-plus": "^1.8.0"
 	},
 	"optionalDependencies": {
-		"@types/node": "^24.10.0"
+		"@types/node": "^24.19.4"
 	},
 	"engines": {
 		"node": "^22.18.0 || ^24.11.0 || >=26.0.0"

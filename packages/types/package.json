@@ -1,6 +1,6 @@
 {
 	"name": "@evex-dev/linejs-types",
-	"version": "3.6.5",
+	"version": "3.6.13",
 	"description": "LINE Thrift type definitions used by @evex-dev/linejs",
 	"homepage": "https://linejs.evex.land",
 	"bugs": {
@@ -49,10 +49,10 @@
 	"dependencies": {},
 	"devDependencies": {
 		"typescript": "^5.9.3",
-		"vite-plus": "^1.4.0"
+		"vite-plus": "^1.8.0"
 	},
 	"optionalDependencies": {
-		"@types/node": "^24.10.0"
+		"@types/node": "^24.19.4"
 	},
 	"engines": {
 		"node": "^22.18.0 || ^24.11.0 || >=26.0.0"
